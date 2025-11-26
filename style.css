@@ -1,0 +1,339 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+h1 {
+  color: #2c3e50;
+}
+#quiz-container {
+  margin-top: 20px;
+}
+#quiz-container button {
+  margin: 5px;
+  padding: 10px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#quiz-container button:hover {
+  background: #2980b9;
+}
+#flashcards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.card {
+  background: #ecf0f1;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: #d6eaf8;
+}
+#organelles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#organelles button {
+  padding: 10px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#organelles button:hover {
+  background: #1e8449;
+}
+#cell-map {
+  text-align: center;
+  margin: 20px;
+}
+#cell-map img {
+  max-width: 600px;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+}
+#info-box {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ecf0f1;
+  border: 1px solid #3498db;
+  border-radius: 5px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+thead {
+  background-color: #d6eaf8;
+}
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+#comparison-image {
+  text-align: center;
+  margin-top: 20px;
+}
+#comparison-image img {
+  max-width: 100%;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+}
+#cwiczenie-pelne-definicje {
+  margin-top: 40px;
+}
+#cwiczenie-pelne-definicje textarea {
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+#cwiczenie-pelne-definicje button {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background-color: #16a085;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#cwiczenie-pelne-definicje button:hover {
+  background-color: #138d75;
+}
+#wynik-pelne-definicje {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#pytania-otwarte {
+  margin-top: 30px;
+}
+#pytanie-box {
+  margin: 15px 0;
+  font-weight: bold;
+}
+#odpowiedz {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+#wynik-box {
+  margin-top: 10px;
+  font-weight: bold;
+}
+#definicje-box {
+  margin-top: 20px;
+  background: #fefefe;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+}
+#definicje-box p {
+  margin-bottom: 10px;
+}
+#definicje-box strong {
+  color: #2c3e50;
+}
+#mapy-komorek {
+  margin-top: 40px;
+}
+.cell-group {
+  margin-bottom: 30px;
+  text-align: center;
+}
+.cell-group img {
+  max-width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+ul {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+.cell-group {
+  margin-bottom: 30px;
+  text-align: center;
+}
+.cell-group img {
+  max-width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+#cwiczenie-grzybowa {
+  margin-top: 40px;
+}
+#cwiczenie-grzybowa img {
+  max-width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+#cwiczenie-grzybowa input[type="text"] {
+  margin: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+#cwiczenie-grzybowa button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#cwiczenie-grzybowa button:hover {
+  background-color: #1e8449;
+}
+#wynik-grzybowa {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#cwiczenie-zwierzeca {
+  margin-top: 40px;
+}
+#cwiczenie-zwierzeca img {
+  max-width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+#cwiczenie-zwierzeca input[type="text"] {
+  margin: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+#cwiczenie-zwierzeca button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#cwiczenie-zwierzeca button:hover {
+  background-color: #d35400;
+}
+#wynik-zwierzeca {
+  margin-top: 15px;
+  font-weight: bold;
+}
+#cwiczenie-roslinna {
+  margin-top: 40px;
+}
+#cwiczenie-roslinna img {
+  max-width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+#cwiczenie-roslinna input[type="text"] {
+  margin: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+#cwiczenie-roslinna button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#cwiczenie-roslinna button:hover {
+  background-color: #27ae60;
+}
+#wynik-roslinna {
+  margin-top: 15px;
+  font-weight: bold;
+}
+#cwiczenie-bakteryjna {
+  margin-top: 40px;
+}
+#cwiczenie-bakteryjna img {
+  max-width: 500px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+#cwiczenie-bakteryjna input[type="text"] {
+  margin: 5px;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+#cwiczenie-bakteryjna button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #9b59b6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#cwiczenie-bakteryjna button:hover {
+  background-color: #8e44ad;
+}
+#wynik-bakteryjna {
+  margin-top: 15px;
+  font-weight: bold;
+}
+#cwiczenie-pelne-definicje {
+  margin-top: 40px;
+}
+#cwiczenie-pelne-definicje textarea {
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+#cwiczenie-pelne-definicje button {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background-color: #16a085;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#cwiczenie-pelne-definicje button:hover {
+  background-color: #138d75;
+}
+#cwiczenie-pelne-definicje textarea {
+  width: 100%;
+  height: 60px;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
